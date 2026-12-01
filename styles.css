@@ -206,5 +206,21 @@ body:has(#navHome.active) .hero{min-height:auto!important;padding-bottom:46px!im
 
 /* v53 */.handwriting-assist{margin-top:16px;padding:14px;border:1px solid #d5c7aa;border-radius:12px;background:#fffaf0}.handwriting-compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.handwriting-text{max-height:420px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.handwriting-original-image{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:10px auto;border:1px solid var(--line);border-radius:10px}@media(max-width:760px){.handwriting-compare-grid{grid-template-columns:1fr}}
 
-/* v54 lean UI */
-.site-header nav{gap:14px!important}.site-header nav a{font-size:13px!important}.meta-form-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.meta-form-grid,.admin-grid{grid-template-columns:1fr}}
+
+/* v55 print fixes */
+@media print{
+  body:not(:has(#book)) main > *{display:none!important}
+  body:not(:has(#book)) main > #detail{display:block!important}
+  body:not(:has(#book)) #detail.hidden{display:block!important}
+  body:not(:has(#book)) #detail > .panel{display:block!important}
+  body:not(:has(#book)) #detail #dPhoto.hidden,
+  body:not(:has(#book)) #detail #dFile.hidden{display:none!important}
+  body:not(:has(#book)) #detail .serving-tools,
+  body:not(:has(#book)) #detail #ingredientsToGrocery,
+  body:not(:has(#book)) #detail #groceryRecipeMsg,
+  body:not(:has(#book)) #detail .rating-section,
+  body:not(:has(#book)) #detail #comments,
+  body:not(:has(#book)) #detail h3:last-of-type,
+  body:not(:has(#book)) #detail #comment,
+  body:not(:has(#book)) #detail #post{display:none!important}
+}
