@@ -205,3 +205,6 @@ body:has(#navHome.active) .hero{min-height:auto!important;padding-bottom:46px!im
 /* v48 smart printed and handwritten OCR */.import-warnings:has(li:first-child){border-color:#c87063;background:#fff2ef}.import-warnings li{margin:4px 0}
 
 /* v53 */.handwriting-assist{margin-top:16px;padding:14px;border:1px solid #d5c7aa;border-radius:12px;background:#fffaf0}.handwriting-compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.handwriting-text{max-height:420px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.handwriting-original-image{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:10px auto;border:1px solid var(--line);border-radius:10px}@media(max-width:760px){.handwriting-compare-grid{grid-template-columns:1fr}}
+
+/* v54 lean UI */
+.site-header nav{gap:14px!important}.site-header nav a{font-size:13px!important}.meta-form-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.admin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.meta-form-grid,.admin-grid{grid-template-columns:1fr}}
