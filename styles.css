@@ -205,21 +205,3 @@ body:has(#navHome.active) .hero{min-height:auto!important;padding-bottom:46px!im
 /* v48 smart printed and handwritten OCR */.import-warnings:has(li:first-child){border-color:#c87063;background:#fff2ef}.import-warnings li{margin:4px 0}
 
 /* v53 */.handwriting-assist{margin-top:16px;padding:14px;border:1px solid #d5c7aa;border-radius:12px;background:#fffaf0}.handwriting-compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.handwriting-text{max-height:420px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.handwriting-original-image{display:block;max-width:100%;max-height:420px;object-fit:contain;margin:10px auto;border:1px solid var(--line);border-radius:10px}@media(max-width:760px){.handwriting-compare-grid{grid-template-columns:1fr}}
-
-
-/* v56 clean individual recipe print */
-@media print{
-  body:not(:has(#book)) #detail > .panel > .row.between > .row{display:none!important}
-  body:not(:has(#book)) #detail .serving-tools,
-  body:not(:has(#book)) #detail #ingredientsToGrocery,
-  body:not(:has(#book)) #detail #groceryRecipeMsg,
-  body:not(:has(#book)) #detail .rating-section,
-  body:not(:has(#book)) #detail #comments,
-  body:not(:has(#book)) #detail #comment,
-  body:not(:has(#book)) #detail #post,
-  body:not(:has(#book)) #detail p:has(#dFile){display:none!important}
-  body:not(:has(#book)) #detail .panel{font-size:11pt!important;color:#122f43!important}
-  body:not(:has(#book)) #detail #dTitle{font-size:26pt!important;margin:8px 0!important}
-  body:not(:has(#book)) #detail h3{font-size:15pt!important;margin:20px 0 8px!important}
-  body:not(:has(#book)) #detail .pre{line-height:1.45!important}
-}
