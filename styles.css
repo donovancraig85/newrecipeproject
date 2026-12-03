@@ -235,3 +235,54 @@ body{background:var(--page-bg)!important;color:var(--text)!important;transition:
 html[data-theme="dark"] .photo,html[data-theme="dark"] .card-photo{filter:saturate(.92) brightness(.92)}
 @media(max-width:980px){.theme-toggle span{display:none}.theme-toggle{width:42px;padding:10px 0!important}}
 @media print{html[data-theme="dark"],html[data-theme="dark"] body{--paper:#fff;--white:#fff;--navy:#17354a;--soft:#f0ede8;--line:#dedbd5;--muted:#6d7a83;background:#fff!important;color:#17354a!important;color-scheme:light}.theme-toggle{display:none!important}}
+
+/* v68 comprehensive dark-mode readability repairs */
+html[data-theme="dark"] body,
+html[data-theme="dark"] main,
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .page-panel,
+html[data-theme="dark"] .meal-calendar,
+html[data-theme="dark"] .admin-grid,
+html[data-theme="dark"] .admin-card,
+html[data-theme="dark"] .pantry-list,
+html[data-theme="dark"] .grocery-list,
+html[data-theme="dark"] #bookPages,
+html[data-theme="dark"] .book-recipe{color:var(--text)!important}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] h4,
+html[data-theme="dark"] p,html[data-theme="dark"] strong,html[data-theme="dark"] label,
+html[data-theme="dark"] .pre,html[data-theme="dark"] .book-ing,html[data-theme="dark"] .book-ins,
+html[data-theme="dark"] .book-instructions,html[data-theme="dark"] .book-instruction-row,
+html[data-theme="dark"] #dIng,html[data-theme="dark"] #dIns,html[data-theme="dark"] #dDesc,html[data-theme="dark"] #dNotes{color:var(--text)!important}
+html[data-theme="dark"] small,html[data-theme="dark"] .muted,html[data-theme="dark"] .book-meta,
+html[data-theme="dark"] .admin-card p,html[data-theme="dark"] .admin-card small{color:var(--text-soft)!important}
+
+/* Meal planner */
+html[data-theme="dark"] .day-card,html[data-theme="dark"] .meal-day{background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .day-card select,html[data-theme="dark"] .meal-day select{background:var(--surface-raised)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .day-card label,html[data-theme="dark"] .meal-day label{color:var(--text-soft)!important}
+html[data-theme="dark"] .day-card button,html[data-theme="dark"] .meal-day button{background:#203b4d!important;color:#fff!important;border-color:var(--border)!important}
+
+/* Administrator */
+html[data-theme="dark"] .stat-card,html[data-theme="dark"] .admin-stat{background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .stat-card *,html[data-theme="dark"] .admin-stat *{color:var(--text)!important}
+html[data-theme="dark"] .admin-card button.alt{background:var(--surface-raised)!important;color:var(--text)!important;border-color:var(--border)!important}
+
+/* Grocery + Pantry item rows */
+html[data-theme="dark"] .grocery-item,html[data-theme="dark"] .pantry-item,
+html[data-theme="dark"] #groceryItems>*,html[data-theme="dark"] #pantryItems>*{background:var(--surface-raised)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .grocery-item span,html[data-theme="dark"] .pantry-item span,
+html[data-theme="dark"] #groceryItems span,html[data-theme="dark"] #pantryItems span{color:var(--text)!important}
+html[data-theme="dark"] .grocery-item small,html[data-theme="dark"] #groceryItems small{color:var(--text-soft)!important}
+html[data-theme="dark"] .danger{color:#fff!important}
+
+/* Cookbook screen stays dark/readable, print remains white */
+html[data-theme="dark"] .book-cover{background:var(--page-bg)!important;color:var(--text)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .book-cover h1,html[data-theme="dark"] .book-cover h2,html[data-theme="dark"] .book-cover p{color:var(--text)!important}
+html[data-theme="dark"] .book-recipe{background:var(--surface)!important;border-color:var(--border)!important}
+html[data-theme="dark"] .book-recipe h2,html[data-theme="dark"] .book-recipe h3{color:var(--text)!important}
+html[data-theme="dark"] .book-recipe .pre,html[data-theme="dark"] .book-recipe .book-instructions,html[data-theme="dark"] .book-recipe .book-instruction-row{color:var(--text)!important}
+
+/* Inputs and buttons remain legible everywhere */
+html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:#8fa2ae!important}
+html[data-theme="dark"] input[type="checkbox"]{accent-color:var(--accent)}
+@media print{html[data-theme="dark"] .book-cover,html[data-theme="dark"] .book-recipe,html[data-theme="dark"] .book-recipe *,html[data-theme="dark"] .book-cover *{background:#fff!important;color:#17354a!important;border-color:#dedbd5!important}}
