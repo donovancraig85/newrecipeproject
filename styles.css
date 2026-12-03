@@ -209,3 +209,6 @@ body:has(#navHome.active) .hero{min-height:auto!important;padding-bottom:46px!im
 .book-instructions{font:inherit;padding-left:24px;white-space:normal}.book-instructions li{margin:0 0 10px;padding-left:4px;line-height:1.55}
 
 .book-instruction-row{margin:0 0 10px;line-height:1.55}
+
+/* v64 shared recipe modules, bulk grocery controls, multi-page import */
+.import-page-list{white-space:pre-wrap;background:var(--soft);border-radius:10px;padding:10px;min-height:0;color:var(--muted);font:12px/1.5 Arial,sans-serif}.import-page-list:empty{display:none}.grocery-add .danger{border:0;border-radius:9px;padding:12px 18px;cursor:pointer}
