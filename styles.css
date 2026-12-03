@@ -348,3 +348,15 @@ body:has(#navHome.active) #library>.hero h1,body:has(#navHome.active) #library>.
 body:has(#navHome.active) #library>.hero .hero-rule{width:min(520px,70vw)!important}
 body:has(#navHome.active) #library>.hero .home-search{width:min(820px,calc(100vw - 40px))!important;margin:24px auto 14px!important;position:static!important;left:auto!important;right:auto!important;transform:none!important}
 body:has(#navHome.active) #library>.hero .home-category-pills{width:min(1260px,calc(100vw - 36px))!important;margin:10px auto 0!important;position:relative!important;left:50%!important;transform:translateX(-50%)!important;justify-content:center!important}
+
+/* v76 Home/search stability + ingredient editor dark mode */
+body:has(#navHome.active) #library>.hero{position:relative!important;left:auto!important;right:auto!important;transform:none!important;margin:0 auto!important;width:min(1000px,100%)!important;max-width:1000px!important}
+body:has(#navHome.active) .home-search{position:relative!important;left:auto!important;right:auto!important;transform:none!important;margin:24px auto 14px!important;width:min(820px,calc(100vw - 40px))!important;align-self:center!important}
+body:has(#navHome.active) .home-category-pills{position:relative!important;left:50%!important;transform:translateX(-50%)!important;width:min(1400px,calc(100vw - 40px))!important;margin:8px auto 10px!important;display:flex!important;justify-content:center!important;align-items:center!important;gap:9px!important;flex-wrap:wrap!important}
+.home-category-pill.active{background:var(--accent)!important;color:#10202c!important;border-color:var(--accent)!important}
+html[data-theme="dark"] .ingredient-section-row{background:#132938!important;border-color:#466479!important;color:#f6f2e8!important}
+html[data-theme="dark"] .ingredient-section-row .section-name,html[data-theme="dark"] .ingredient-section-row .section-items{background:#0f2635!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .ingredient-section-row .section-name::placeholder,html[data-theme="dark"] .ingredient-section-row .section-items::placeholder{color:#9fb0ba!important}
+html[data-theme="dark"] .ingredient-section-head .move-section{background:#203b4d!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .ingredient-section-head .remove-section{background:#d96d63!important;color:#fff!important}
+html[data-theme="dark"] .ingredient-section-editor .muted{color:#c3d0d7!important}
