@@ -324,3 +324,17 @@ html[data-theme="dark"] .pantry-recipe-link h3,html[data-theme="dark"] .pantry-r
 /* force the general page wrappers away from hard-coded colors */
 html[data-theme="dark"] .page-panel{background:#0c1d29!important}
 html[data-theme="dark"] .page-title h1,html[data-theme="dark"] .page-title h2,html[data-theme="dark"] .page-title p{color:#fff!important}
+
+/* v70 monthly planner: exact dynamically generated card override */
+:root{--planner-card:#ffffff;--planner-card-text:#17354a;--planner-field:#ffffff;--planner-field-text:#17354a;--planner-label:#6d7a83}
+html[data-theme="dark"]{--planner-card:#132938;--planner-card-text:#ffffff;--planner-field:#0f2635;--planner-field-text:#ffffff;--planner-label:#c3d0d7}
+.month-grid .month-day:not(.blank){background:var(--planner-card)!important;color:var(--planner-card-text)!important;border:1px solid var(--border)!important}
+.month-grid .month-day:not(.blank) .day-number{color:var(--planner-card-text)!important}
+.month-grid .month-day:not(.blank) label{color:var(--planner-label)!important}
+.month-grid .month-day:not(.blank) select{background:var(--planner-field)!important;color:var(--planner-field-text)!important;border-color:var(--border)!important;color-scheme:light}
+html[data-theme="dark"] .month-grid .month-day:not(.blank) select{color-scheme:dark!important}
+html[data-theme="dark"] .month-grid .month-day:not(.blank) select option{background:#0f2635!important;color:#fff!important}
+html[data-theme="dark"] .month-grid .month-day:not(.blank) .day-actions button{background:#203b4d!important;color:#fff!important;border:1px solid #466479!important}
+
+/* v71 quality-of-life */
+.back-to-top{position:fixed;right:24px;bottom:24px;width:48px;height:48px;border-radius:50%;border:1px solid var(--border);background:var(--accent);color:#10202c;font-size:24px;font-weight:700;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:.18s;z-index:50;box-shadow:var(--shadow)}.back-to-top.show{opacity:1;pointer-events:auto;transform:none}.recipe-pager{display:flex;justify-content:space-between;gap:15px;margin:28px 0}.search-status-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.clear-search{padding:7px 11px!important}.admin-tools{display:flex;justify-content:flex-end;margin:10px 0}.admin-tools button{border:0;border-radius:9px;padding:11px 15px;background:var(--accent);color:#10202c;cursor:pointer}@media(max-width:650px){.recipe-pager{display:grid;grid-template-columns:1fr 1fr}.back-to-top{right:14px;bottom:14px}.search-status-row{align-items:flex-start;flex-direction:column}}
