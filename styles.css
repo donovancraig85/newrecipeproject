@@ -376,3 +376,24 @@ body:has(#navHome.active) #library>.hero .home-category-pills{display:flex!impor
 
 /* v80 searchable Meal Planner recipe picker */
 .planner-add-row{display:flex!important;justify-content:flex-start!important;margin-top:8px!important}.planner-add-row .add-recipe{width:auto!important;min-width:108px!important;min-height:36px!important;padding:7px 11px!important;font-size:11px!important;border-radius:8px!important}.planner-recipe-dialog{width:min(92vw,620px)!important}.planner-picker h2{margin:0 0 4px}.planner-picker>.row{margin-bottom:14px}.planner-picker #plannerRecipeSearch{width:100%;margin:4px 0 14px;background:var(--surface-raised)!important;color:var(--text)!important;border-color:var(--border)!important}.planner-recipe-results{display:grid;gap:7px;max-height:55vh;overflow:auto;padding-right:4px}.planner-picker-result{display:grid!important;gap:3px!important;text-align:left!important;width:100%!important;padding:11px 13px!important;border:1px solid var(--border)!important;border-radius:10px!important;background:var(--surface)!important;color:var(--text)!important;cursor:pointer!important}.planner-picker-result:hover{border-color:var(--accent)!important}.planner-picker-result strong{color:var(--text)!important}.planner-picker-result small{color:var(--text-soft)!important;font-size:11px}.planner-picker-empty{padding:25px;text-align:center}html[data-theme="dark"] .planner-recipe-dialog{background:var(--surface)!important;color:var(--text)!important}@media(max-width:650px){.planner-add-row{display:block!important}.planner-add-row .add-recipe{width:auto!important;min-height:38px!important}.planner-recipe-dialog{width:calc(100% - 18px)!important}.planner-recipe-results{max-height:62vh}}
+
+/* v81 mobile navigation and touch usability */
+@media(max-width:900px){
+.site-header{position:sticky!important;top:0!important;z-index:6000!important;background:var(--paper)!important;box-shadow:0 2px 10px rgba(16,32,44,.1)!important}
+.mobile-menu-button{display:grid!important;place-items:center!important;background:var(--soft)!important;color:var(--navy)!important;border:1px solid var(--line)!important;box-shadow:none!important}
+.site-header nav#siteNav{top:82px!important;background:var(--paper)!important;color:var(--navy)!important;border-color:var(--line)!important;box-shadow:0 18px 45px rgba(16,32,44,.28)!important}
+.site-header nav#siteNav a{color:var(--navy)!important;background:transparent!important;border-bottom:0!important}
+.site-header nav#siteNav a:hover,.site-header nav#siteNav a:focus-visible{background:var(--soft)!important}
+.site-header nav#siteNav a.active{background:var(--soft)!important;color:var(--navy)!important;border-left:4px solid var(--bronze)!important}
+.header-account{padding-top:5px!important}.header-actions{gap:7px!important}.header-search{min-width:0!important}.auth-button{flex:0 0 auto!important}
+.page-title{margin-bottom:18px!important}.page-title h1{margin-bottom:6px!important}.page-title p{margin-top:0!important}
+.card,.panel,.admin-card,.day-card,.month-day{border-radius:14px!important}.card-body{padding:18px!important}
+.recipe-detail-header{gap:14px!important}.recipe-actions{gap:7px!important}.recipe-actions button{min-height:46px!important}.serving-tools{flex-wrap:wrap!important}.grocery-recipe-button{width:100%!important;min-height:46px!important}
+.planner-heading{gap:15px!important}.month-nav{width:100%!important;justify-content:space-between!important}.month-grid{gap:10px!important}.month-day{padding:12px!important}.planned-recipe-row{grid-template-columns:minmax(0,1fr) 42px!important}.planned-recipe-remove{width:42px!important;height:42px!important}.day-actions button{min-height:42px!important}
+.grocery-row{min-height:58px!important}.grocery-row button{min-height:42px!important}.pantry-match{margin-top:28px!important}.admin-grid{grid-template-columns:1fr!important}.quality-filters{gap:6px!important}.quality-filters button{min-height:42px!important}
+}
+html[data-theme="dark"] .mobile-menu-button{background:#173247!important;color:#f6f2e8!important;border-color:#466479!important}
+html[data-theme="dark"] .site-header nav#siteNav{background:#102837!important;color:#f6f2e8!important;border-color:#466479!important}
+html[data-theme="dark"] .site-header nav#siteNav a{color:#f6f2e8!important}
+html[data-theme="dark"] .site-header nav#siteNav a:hover,html[data-theme="dark"] .site-header nav#siteNav a:focus-visible,html[data-theme="dark"] .site-header nav#siteNav a.active{background:#203b4d!important;color:#fff!important}
+@media(max-width:430px){.site-header{padding:8px 12px!important}.site-header nav#siteNav{top:72px!important;left:7px!important;right:7px!important}.header-actions{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important}.theme-toggle{padding:0 10px!important;min-width:44px!important}.theme-toggle span{display:none!important}.auth-button{padding:0 10px!important}.page-title h1{font-size:31px!important}}
