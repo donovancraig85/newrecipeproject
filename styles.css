@@ -286,3 +286,41 @@ html[data-theme="dark"] .book-recipe .pre,html[data-theme="dark"] .book-recipe .
 html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:#8fa2ae!important}
 html[data-theme="dark"] input[type="checkbox"]{accent-color:var(--accent)}
 @media print{html[data-theme="dark"] .book-cover,html[data-theme="dark"] .book-recipe,html[data-theme="dark"] .book-recipe *,html[data-theme="dark"] .book-cover *{background:#fff!important;color:#17354a!important;border-color:#dedbd5!important}}
+
+/* v69 exact dark-mode component selectors */
+html[data-theme="dark"] .month-day{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .month-day.blank{background:transparent!important;border:0!important}
+html[data-theme="dark"] .month-day .day-number{color:#f6f2e8!important}
+html[data-theme="dark"] .month-day label{color:#b6c2ca!important}
+html[data-theme="dark"] .month-day select{background:#0f2635!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .month-day option{background:#0f2635!important;color:#fff!important}
+html[data-theme="dark"] .month-day .day-actions button{background:#203b4d!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .calendar-weekdays span{color:#d5e0e6!important}
+html[data-theme="dark"] .planner-heading h1,html[data-theme="dark"] .planner-heading h2,html[data-theme="dark"] .planner-heading p{color:#fff!important}
+
+html[data-theme="dark"] .admin-stats>div{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .admin-stats>div strong{color:#fff!important}
+html[data-theme="dark"] .admin-stats>div span{color:#b6c2ca!important}
+html[data-theme="dark"] .admin-card{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .admin-card h2,html[data-theme="dark"] .admin-member strong,html[data-theme="dark"] .admin-member,html[data-theme="dark"] #qualitySummary{color:#fff!important}
+html[data-theme="dark"] .admin-member,html[data-theme="dark"] .quality-item{border-color:#355064!important}
+html[data-theme="dark"] .admin-member small,html[data-theme="dark"] .quality-item small{color:#d5e0e6!important}
+html[data-theme="dark"] .quality-filters button{background:#203b4d!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .quality-filters button.active{background:#e2b65e!important;color:#10202c!important}
+
+html[data-theme="dark"] .grocery-row{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .grocery-row span{color:#fff!important}
+html[data-theme="dark"] .grocery-row .grocery-source,html[data-theme="dark"] .grocery-source{color:#b6c2ca!important}
+html[data-theme="dark"] .grocery-section-title{color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .grocery-add input{background:#102c3c!important;color:#fff!important;border-color:#466479!important}
+html[data-theme="dark"] .grocery-add input::placeholder{color:#9fb0ba!important}
+html[data-theme="dark"] .grocery-add button.alt{background:#203b4d!important;color:#fff!important;border:1px solid #466479!important}
+html[data-theme="dark"] .grocery-add button.danger,.dark-mode .danger{color:#fff!important}
+
+html[data-theme="dark"] .pantry-match{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .pantry-recipe-link{background:#132938!important;color:#fff!important;border-color:#355064!important}
+html[data-theme="dark"] .pantry-recipe-link h3,html[data-theme="dark"] .pantry-recipe-link p,html[data-theme="dark"] .pantry-recipe-link .card-body{color:#fff!important}
+
+/* force the general page wrappers away from hard-coded colors */
+html[data-theme="dark"] .page-panel{background:#0c1d29!important}
+html[data-theme="dark"] .page-title h1,html[data-theme="dark"] .page-title h2,html[data-theme="dark"] .page-title p{color:#fff!important}
