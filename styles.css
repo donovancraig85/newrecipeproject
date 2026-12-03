@@ -397,3 +397,13 @@ html[data-theme="dark"] .site-header nav#siteNav{background:#102837!important;co
 html[data-theme="dark"] .site-header nav#siteNav a{color:#f6f2e8!important}
 html[data-theme="dark"] .site-header nav#siteNav a:hover,html[data-theme="dark"] .site-header nav#siteNav a:focus-visible,html[data-theme="dark"] .site-header nav#siteNav a.active{background:#203b4d!important;color:#fff!important}
 @media(max-width:430px){.site-header{padding:8px 12px!important}.site-header nav#siteNav{top:72px!important;left:7px!important;right:7px!important}.header-actions{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important}.theme-toggle{padding:0 10px!important;min-width:44px!important}.theme-toggle span{display:none!important}.auth-button{padding:0 10px!important}.page-title h1{font-size:31px!important}}
+
+/* v82 desktop header uniform-color correction */
+@media(min-width:901px){
+.site-header,.site-header .brand,.site-header nav,.site-header .header-account,.site-header .header-actions{background:var(--paper)!important}
+.site-header nav a{background:transparent!important}
+.site-header nav a.active{background:transparent!important;border-bottom-color:var(--bronze)!important}
+}
+html[data-theme="dark"] .site-header,html[data-theme="dark"] .site-header .brand,html[data-theme="dark"] .site-header nav,html[data-theme="dark"] .site-header .header-account,html[data-theme="dark"] .site-header .header-actions{background:#0e2735!important}
+html[data-theme="dark"] .site-header nav a{background:transparent!important;color:#f6f2e8!important}
+html[data-theme="dark"] .site-header nav a.active{background:transparent!important}
