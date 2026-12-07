@@ -428,3 +428,35 @@ html[data-theme="dark"] .grocery-review-item:not(.in-pantry) small{color:#b6c5cf
 
 /* v88 Pantry quick-add expansion */
 .preset-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.staple-presets>div:first-child h2{margin-bottom:14px!important}@media(max-width:900px){.preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:600px){.preset-grid{grid-template-columns:1fr!important}}
+
+/* v93 dark-mode handwriting assist contrast fix */
+html[data-theme="dark"] .handwriting-assist{
+  background:#102c3b!important;
+  border-color:#466479!important;
+  color:#f2f5f6!important;
+}
+html[data-theme="dark"] .handwriting-assist strong{
+  color:#fff!important;
+}
+html[data-theme="dark"] .handwriting-assist p,
+html[data-theme="dark"] .handwriting-assist .muted{
+  color:#c8d3da!important;
+}
+html[data-theme="dark"] .handwriting-assist #improveHandwriting{
+  background:#d6a94f!important;
+  color:#10202c!important;
+  border-color:#d6a94f!important;
+  font-weight:700!important;
+}
+html[data-theme="dark"] .handwriting-text{
+  background:#0f2635!important;
+  color:#f2f5f6!important;
+  border-color:#466479!important;
+}
+
+/* v94 adjustment contributor name */
+.adjustment-entry{grid-template-columns:minmax(130px,.42fr) minmax(0,1fr) auto!important}
+.adjustment-entry #adjustmentName{min-width:0}
+html[data-theme="dark"] .adjustment-entry input{background:#0f2635!important;color:#f2f5f6!important;border-color:#466479!important}
+html[data-theme="dark"] .adjustment-entry input::placeholder{color:#9fb0ba!important;opacity:1}
+@media(max-width:760px){.adjustment-entry{grid-template-columns:1fr!important}.adjustment-entry button{width:100%}}
