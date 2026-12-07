@@ -428,6 +428,3 @@ html[data-theme="dark"] .grocery-review-item:not(.in-pantry) small{color:#b6c5cf
 
 /* v88 Pantry quick-add expansion */
 .preset-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.staple-presets>div:first-child h2{margin-bottom:14px!important}@media(max-width:900px){.preset-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:600px){.preset-grid{grid-template-columns:1fr!important}}
-
-/* v93 URL recipe importer */
-.url-import-dialog{width:min(92%,660px)}.url-import-dialog form{display:grid;gap:4px}.url-import-dialog input{font-size:16px}.url-import-dialog #urlImportStatus{min-height:20px;margin:4px 0}.library-toolbar #importUrlRecipe{white-space:nowrap}
